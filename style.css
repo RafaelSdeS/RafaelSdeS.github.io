@@ -212,19 +212,19 @@ body {
 
 /* WORK / EXPERIENCE / PROJECT TILES */
 .metric-label { margin-top: 0.4rem; font-size: 0.8rem; color: var(--faint); }
-/* headline: what the project shows, in words; .metric-label under it carries the hard facts */
-.hl { margin-top: 1.25rem; font: 500 1.08rem/1.35 var(--sans); color: var(--accent); text-wrap: balance; }
-.tile h3 { margin-top: 1.25rem; font-size: 1.1rem; font-weight: 700; line-height: 1.3; }
+.tile h3 { margin-top: 1.1rem; font-size: 1.3rem; font-weight: 700; line-height: 1.25; text-wrap: balance; }
+/* subtitle under the h3: what the project shows, in words; .metric-label under it carries the hard facts */
+.hl { margin-top: 0.4rem; font: 500 1rem/1.4 var(--sans); color: var(--accent); text-wrap: balance; }
 .tile h3 a { transition: color 0.2s; }
 .tile h3 a:hover { color: var(--accent); }
 .ext { font-size: 0.7em; color: var(--faint); }
-.sublinks { margin-top: 0.35rem; display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; font: 500 0.75rem var(--mono); color: var(--accent); }
+.sublinks { margin-top: 0.75rem; display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; font: 500 0.75rem var(--mono); color: var(--accent); }
 .sublinks a:hover { text-decoration: underline; }
 .desc { margin-top: 0.6rem; color: var(--muted); font-size: 0.92rem; }
 .desc a, .about p a { color: var(--accent); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; transition: color 0.2s; }
 .desc a:hover, .about p a:hover { color: var(--text); }
 
-/* figure: one per tile, 3:2, and a link to the project (live demo when there is one) */
+/* figure: one per tile, 3:2, and a link to the project (live demo when there is one); a plain div, without the ↗ badge, when the repo is private */
 .shot-link {
   position: relative;
   display: block;
@@ -270,9 +270,9 @@ body {
   -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 18 16 8M7 8h9v9'/%3E%3C/svg%3E") center / 1.125rem no-repeat;
           mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 18 16 8M7 8h9v9'/%3E%3C/svg%3E") center / 1.125rem no-repeat;
 }
-.tile.p:hover .shot-link::before, .tile.p:hover .shot-link::after,
+.tile.p:hover a.shot-link::before, .tile.p:hover a.shot-link::after,
 .shot-link:focus-visible::before, .shot-link:focus-visible::after { opacity: 1; transform: none; }
-@media (hover: none) { .shot-link::before, .shot-link::after { opacity: 0.9; transform: none; } }
+@media (hover: none) { a.shot-link::before, a.shot-link::after { opacity: 0.9; transform: none; } }
 
 /* schematic diagrams (no data): same 3:2 frame as the figures, drawn in the page palette */
 .diagram { background: var(--bg); }

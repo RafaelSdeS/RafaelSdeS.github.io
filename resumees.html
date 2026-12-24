@@ -49,8 +49,8 @@
         <h2>Investigación y experiencia</h2>
         <h3>Investigador de grado, UFRGS (director: Prof. Mateus Grellert) <span>En curso</span></h3>
         <ul>
-          <li>Estudio cómo limitar los kernels de CNN a 2×2/3×3, aptos para Winograd, afecta precisión, eficiencia y robustez INT8 (QAT) (152 ejecuciones en PCAD): alternar 3×3/2×2 reduce los MAC un 24 % sin pérdida de precisión medible.</li>
-          <li>Con Thomas Schmitz: evalué sus aceleradores Winograd en FPGA en 16 redes y entrené su red de 4 bits (68,51 % top-1 en ImageNet). Coautor: IEEE OJCAS (en prep.), ISCAS (en revisión).</li>
+          <li>Estudio kernels 2×2/3×3 (Winograd) en CNN (559 entrenamientos, INT8): una red solo con 2×2 superó a VGG16 (60,63 % frente a 59,45 %) con un sexto de los parámetros; alternar 3×3/2×2 redujo los MAC un 24 % sin pérdida medible.</li>
+          <li>Con Thomas Schmitz: evalué sus aceleradores Winograd en FPGA en 16 redes y entrené su red de 4 bits (68,51 % top-1 en ImageNet). Coautor: IEEE OJCAS e ISCAS 2027 (ambos en revisión).</li>
         </ul>
         <h3>Projeto VORIS, LABMETRO UFSC (con el Prof. Diego Fabre) <span>2025</span></h3>
         <ul>
@@ -76,7 +76,7 @@
         </ul>
         <h3><a href="https://github.com/RafaelSdeS/finance_analysis">Finanzas cuantitativas, mercado de acciones brasileño (B3)</a> <span>En curso</span></h3>
         <ul>
-          <li>Pipeline point-in-time sin sesgo de supervivencia: B3 desde 2000 con empresas deslistadas, ~9600 tickers de EE.&nbsp;UU. (SEC EDGAR, FRED); LightGBM, modelo de riesgo y optimizador con costos en backtests walk-forward (en curso).</li>
+          <li>Pipeline point-in-time de B3 desde 2010, con deslistadas; LightGBM, modelo de riesgo y optimizador con costos en backtests walk-forward. Rastreé la ventaja aparente del modelo hasta una fuga de lookahead y la corregí.</li>
         </ul>
         <h3><a href="https://github.com/matregnago/vllm-parallelism-benchmark">vLLM Parallelism Benchmark, Evaluación de Desempeño (UFRGS)</a></h3>
         <ul>

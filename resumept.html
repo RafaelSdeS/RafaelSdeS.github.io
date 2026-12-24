@@ -49,8 +49,8 @@
         <h2>Pesquisa e Experiência</h2>
         <h3>Iniciação Científica, UFRGS (orientador: Prof. Mateus Grellert) <span>Em andamento</span></h3>
         <ul>
-          <li>Estudo o efeito de restringir kernels de CNN a 2×2/3×3 (adequados ao Winograd) na acurácia, eficiência e robustez INT8 (QAT), com 152 execuções no PCAD: alternar 3×3/2×2 cortou 24% dos MACs sem perda mensurável de acurácia.</li>
-          <li>Com Thomas Schmitz: avaliei seus aceleradores Winograd em FPGA em 16 redes e treinei a rede de 4 bits (68,51% de top-1 no ImageNet). Coautor: IEEE OJCAS (em prep.), ISCAS (em avaliação).</li>
+          <li>Estudo kernels 2×2/3×3 (Winograd) em CNNs (559 treinos no PCAD, INT8): uma rede só com 2×2 superou a VGG16 (60,63% contra 59,45%) com um sexto dos parâmetros; alternar 3×3/2×2 cortou 24% dos MACs sem perda mensurável.</li>
+          <li>Com Thomas Schmitz: avaliei seus aceleradores Winograd em FPGA em 16 redes e treinei a rede de 4 bits (68,51% de top-1 no ImageNet). Coautor: IEEE OJCAS e ISCAS 2027 (ambos em avaliação).</li>
         </ul>
         <h3>Projeto VORIS, LABMETRO UFSC (com o Prof. Diego Fabre) <span>2025</span></h3>
         <ul>
@@ -76,7 +76,7 @@
         </ul>
         <h3><a href="https://github.com/RafaelSdeS/finance_analysis">Finanças Quantitativas, mercado de ações brasileiro (B3)</a> <span>Em andamento</span></h3>
         <ul>
-          <li>Pipeline point-in-time sem viés de sobrevivência: B3 desde 2000 com deslistadas, ~9.600 tickers dos EUA (SEC EDGAR, FRED); LightGBM, modelo de risco e otimizador com custos em backtest walk-forward (em andamento).</li>
+          <li>Pipeline point-in-time da B3 desde 2010, com deslistadas; LightGBM, modelo de risco e otimizador com custos em backtest walk-forward. Rastreei a vantagem aparente do modelo até um vazamento de lookahead no volume e o corrigi.</li>
         </ul>
         <h3><a href="https://github.com/matregnago/vllm-parallelism-benchmark">vLLM Parallelism Benchmark, Avaliação de Desempenho (UFRGS)</a></h3>
         <ul>
