@@ -6,17 +6,17 @@ Portfolio of a Computer Engineering student at UFRGS (Brazil) working on hardwar
 
 ## What's on it
 
-- **Current work:** undergraduate research on restricting CNN kernels for Winograd hardware, the Winograd FPGA accelerators I work on with Thomas Schmitz (co-author of two papers in submission), and an ML portfolio-construction study for the Brazilian stock market (B3).
+- **Current work:** undergraduate research on restricting CNN kernels for Winograd hardware, the Winograd FPGA accelerators I work on with Thomas Schmitz (co-author of two papers under review), and an ML portfolio-construction study for the Brazilian stock market (B3).
 - **Experience:** Projeto VORIS (laser-triangulation 3D measurement at LABMETRO, UFSC) and E3 UFSC (Shell Eco-marathon team).
-- **Projects:** Diplomacy (a web app for Model UN simulations, online pilot), a planned local coding assistant on an 8 GB laptop GPU, LUNAX Fire Calendar (NASA Space Apps 2026), Conecta+ (IBM SkillsBuild challenge, team lead), a vLLM parallelism benchmark, File Organizer, Breakout in C and an open-source contribution to PAM UFRGS.
+- **Projects:** Diplomacy (a web app for Model UN simulations, online pilot), a local coding assistant on an 8 GB laptop GPU (in progress), LUNAX Fire Calendar (NASA Space Apps 2026), Conecta+ (IBM SkillsBuild challenge, team lead), an LLM benchmark across multiple GPUs, File Organizer, Breakout in C and an open-source contribution to PAM UFRGS.
 - **Activities:** UFRGSMUN 2026, UN Office of Counter-Terrorism committee.
 - **Stack & contact**, plus a one-page résumé in each language.
 
-Every card follows the same shape: a figure, a headline with the result, what I did and what I learned.
+Every card follows the same shape: a figure, what the project is, what it shows, what I did and what I learned.
 
 ## How it's built
 
-Plain HTML and CSS, with a small inline vanilla-JS script. No framework, no build step, no dependencies.
+Plain HTML and CSS, with two small inline vanilla-JS scripts. No framework, no build step, no dependencies.
 
 - Four languages with the same structure: `index.html` (English, primary), `indexpt.html` (Portuguese), `indexes.html` (Spanish) and `indexfr.html` (French). The header pill switches EN ↔ PT; Spanish and French are linked only from the footer.
 - Dark and light themes, following the system preference, with a manual toggle.
@@ -30,7 +30,9 @@ index*.html                 the site (EN / PT / ES / FR)
 style.css, media.css        components and tokens / responsive overrides
 resume*.html, resume.css    one-page résumés; resume*.pdf are their printed versions
 assets/images/              portrait, event photos, project figures, link-preview cards
+assets/docs/                VORIS research report (PDF)
 assets/icons/               IcoMoon icon font
+404.html                    error page; redirects links from the old /PersonalSite/ address
 tools/og-card.html          template for the link-preview images
 ```
 
