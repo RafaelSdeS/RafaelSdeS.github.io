@@ -12,7 +12,7 @@ Portfolio of a Computer Engineering student at UFRGS (Brazil) working on hardwar
 - **Activities:** UFRGSMUN 2026, UN Office of Counter-Terrorism committee.
 - **Stack & contact**, plus a one-page résumé in each language.
 
-Every card follows the same shape: a figure, what the project is, what it shows, what I did and what I learned.
+Every card follows the same shape: a figure (the logo and, one slide over, a screen of the app, when it has a logo), what the project is, what it shows, what I did and what I learned.
 
 ## How it's built
 

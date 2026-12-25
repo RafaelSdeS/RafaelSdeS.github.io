@@ -274,6 +274,39 @@ body {
 .shot-link:focus-visible::before, .shot-link:focus-visible::after { opacity: 1; transform: none; }
 @media (hover: none) { a.shot-link::before, a.shot-link::after { opacity: 0.9; transform: none; } }
 
+/* two figures in one frame (logo, then the app's screen): a scroll-snap row, so touch swipes natively; the arrow is
+   for the mouse and keyboard, and sits on the side it goes to (.end = second figure showing, set by the body script) */
+.shots { position: relative; margin-bottom: 1.25rem; }
+.track { display: flex; gap: 0.75rem; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; scrollbar-width: none; border-radius: 10px; }
+.motion .track { scroll-behavior: smooth; }
+.track::-webkit-scrollbar { display: none; }
+.track .shot-link { flex: 0 0 100%; margin-bottom: 0; scroll-snap-align: start; }
+.slide {
+  position: absolute;
+  z-index: 3;
+  top: calc(50% - 1.125rem);
+  right: 0.75rem;
+  width: 2.25rem;
+  height: 2.25rem;
+  padding: 0;
+  border: 1px solid var(--border-hi);
+  border-radius: 50%;
+  background: var(--tile);
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+.slide:hover { border-color: var(--accent); }
+.slide::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--accent);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m10 6 6 6-6 6'/%3E%3C/svg%3E") center / 1.125rem no-repeat;
+          mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m10 6 6 6-6 6'/%3E%3C/svg%3E") center / 1.125rem no-repeat;
+}
+.end .slide { right: auto; left: 0.75rem; }
+.end .slide::before { transform: scaleX(-1); }
+
 /* schematic diagrams (no data): same 3:2 frame as the figures, drawn in the page palette */
 .diagram { background: var(--bg); }
 .diagram .box { fill: var(--tile); stroke: var(--border-hi); }
