@@ -299,6 +299,7 @@
         <div class="sublinks">
           <a href="https://conecta-mais.onrender.com/" target="_blank" rel="noopener noreferrer">Live demo (may take ~1 min to wake up) &#8599;</a>
           <a href="https://github.com/RafaelSdeS/conecta-mais/blob/main/DOCUMENTACAO_CONECTA.pdf" target="_blank" rel="noopener noreferrer">Docs (PDF, PT) &#8599;</a>
+          <a href="assets/docs/ibm-skillsbuild-certificate.pdf" target="_blank" rel="noopener noreferrer">Completion certificate (PDF) &#8599;</a>
         </div>
         <p class="desc">Decision-support system for the IBM SkillsBuild &amp; Funda&ccedil;&atilde;o Telef&ocirc;nica Vivo challenge: ranks municipalities for connectivity expansion with public data (Anatel, IBGE, INEP), financial analysis, portfolio optimization and an IBM Granite agent that explains each recommendation.</p>
         <details>
@@ -327,11 +328,12 @@
         <ul class="tags"><li>Python</li><li>vLLM</li><li>HPC</li></ul>
       </article>
       <article class="tile s4 p">
-        <a class="shot-link" href="https://github.com/RafaelSdeS/File-Organizer" target="_blank" rel="noopener noreferrer" aria-label="File Organizer — project"><img class="shot" src="assets/images/projects/file-organizer.webp" alt="File Organizer&rsquo;s desktop app on the demo folder: the proposed folders in a list, the text of the selected file beside it and, below, a map with one block per file, the doubtful ones in amber" width="960" height="640" loading="lazy" /></a>
+        <a class="shot-link" href="https://rafaelsdes.github.io/File-Organizer/" target="_blank" rel="noopener noreferrer" aria-label="File Organizer — app website"><img class="shot" src="assets/images/projects/file-organizer.svg" alt="File Organizer&rsquo;s logo: a blue folder filled with blocks of different sizes in shades of blue, one of them amber" width="600" height="400" loading="lazy" /></a>
         <span class="label">Open-source tool &middot; solo</span>
-        <h3><a href="https://github.com/RafaelSdeS/File-Organizer" target="_blank" rel="noopener noreferrer">File Organizer <span class="ext">&#8599;</span></a></h3>
+        <h3><a href="https://rafaelsdes.github.io/File-Organizer/" target="_blank" rel="noopener noreferrer">File Organizer <span class="ext">&#8599;</span></a></h3>
         <p class="hl">Sorts a messy folder by meaning, not by filename</p>
         <div class="metric-label">68-file Portuguese/English demo: 0.90 agreement with the true topics (ARI) &middot; runs offline on a CPU, and a test proves it &middot; every run can be undone</div>
+        <div class="sublinks"><a href="https://github.com/RafaelSdeS/File-Organizer" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a></div>
         <p class="desc">A local desktop app and command-line tool that reads the documents in a folder, groups them by what they are about with multilingual embeddings and KMeans, and moves them into folders named by their keywords, with a preview before and an undo after.</p>
         <details>
           <summary>Contribution &amp; learnings</summary>
@@ -341,19 +343,20 @@
         <ul class="tags"><li>Python</li><li>NLP</li><li>Clustering</li></ul>
       </article>
       <article class="tile s4 p">
-        <a class="shot-link" href="https://github.com/vkveiga/pam-ufrgs/pull/1" target="_blank" rel="noopener noreferrer" aria-label="PAM UFRGS — pull request"><img class="shot" src="assets/images/projects/pam.webp" alt="Graduation forecast view added to the PAM UFRGS app: a semester-by-semester plan of the remaining courses" width="959" height="640" loading="lazy" /></a>
-        <span class="label">Open-source contribution</span>
-        <h3><a href="https://github.com/vkveiga/pam-ufrgs/pull/1" target="_blank" rel="noopener noreferrer">PAM UFRGS: course enrollment assistant <span class="ext">&#8599;</span></a></h3>
+        <a class="shot-link" href="https://rafaelsdes.github.io/pam-ufrgs/#/sobre" target="_blank" rel="noopener noreferrer" aria-label="PAM UFRGS — app website"><img class="shot" src="assets/images/projects/pam.svg" alt="PAM&rsquo;s logo: the name in white on blue, with the P built from class-schedule blocks, one of them orange" width="600" height="400" loading="lazy" /></a>
+        <span class="label">Open source &middot; independent continuation</span>
+        <h3><a href="https://rafaelsdes.github.io/pam-ufrgs/#/sobre" target="_blank" rel="noopener noreferrer">PAM UFRGS: course enrollment assistant <span class="ext">&#8599;</span></a></h3>
         <p class="hl">AI course assistant and graduation forecast for UFRGS students</p>
-        <div class="metric-label">Pull request, not merged (upstream no longer maintained) &middot; Vue &middot; rate-limited AI endpoint &middot; Vitest tests</div>
+        <div class="metric-label">Live for Computer Science and Computer Engineering students &middot; Vue &middot; rate-limited AI endpoint &middot; every deploy has to pass the Vitest tests</div>
         <div class="sublinks">
-          <a href="https://github.com/RafaelSdeS/pam-ufrgs" target="_blank" rel="noopener noreferrer">My fork &#8599;</a>
-          <a href="https://github.com/vkveiga/pam-ufrgs" target="_blank" rel="noopener noreferrer">Upstream repo &#8599;</a>
+          <a href="https://github.com/RafaelSdeS/pam-ufrgs" target="_blank" rel="noopener noreferrer">GitHub &#8599;</a>
+          <a href="https://github.com/vkveiga/pam-ufrgs" target="_blank" rel="noopener noreferrer">Original project &#8599;</a>
+          <a href="https://github.com/vkveiga/pam-ufrgs/pull/1" target="_blank" rel="noopener noreferrer">Pull request &#8599;</a>
         </div>
-        <p class="desc">Pull request to an open-source UFRGS enrollment-assistance app, adding features I missed while using it as a student.</p>
+        <p class="desc">Helps UFRGS students build a class schedule and plan the rest of their degree. The original app, with its schedule generator, is by vkveiga. I started with a pull request, which was not merged (the original is no longer maintained), and now keep an independent continuation with its own website.</p>
         <details>
           <summary>Contribution &amp; learnings</summary>
-          <p><strong>How I contributed</strong>I added an AI assistant for course and schedule questions (scoped to the selected program, with production CORS/CSP and rate limits), a graduation forecast with PDF export, .ics schedule export with side-by-side comparison, and set up Vitest with tests for the core services.</p>
+          <p><strong>How I contributed</strong>I added an AI assistant for course and schedule questions (scoped to the selected program, with production CORS/CSP and rate limits); a graduation forecast with PDF export that can simulate failing a course; optional courses and a preferred time of day in the schedule generator; and help during enrollment and the semester: a Plan B when a class is full, a warning when a time, room or professor changes, absence tracking and .ics export. I also made the landing page and set up Vitest and automatic deployment.</p>
           <p><strong>What I learned</strong>How to contribute to someone else&rsquo;s codebase: follow its conventions, keep a pull request focused and explain why each change matters so the maintainer can review it quickly; and how to add tests around code I did not write.</p>
         </details>
         <ul class="tags"><li>Vue</li><li>Vitest</li><li>Open Source</li></ul>

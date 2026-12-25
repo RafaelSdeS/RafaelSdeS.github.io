@@ -8,7 +8,7 @@ Portfolio of a Computer Engineering student at UFRGS (Brazil) working on hardwar
 
 - **Current work:** undergraduate research on restricting CNN kernels for Winograd hardware, the Winograd FPGA accelerators I work on with Thomas Schmitz (co-author of two papers under review), and an ML portfolio-construction study for the Brazilian stock market (B3).
 - **Experience:** Projeto VORIS (laser-triangulation 3D measurement at LABMETRO, UFSC) and E3 UFSC (Shell Eco-marathon team).
-- **Projects:** Diplomacy (a web app for Model UN simulations, online pilot), a local coding assistant on an 8 GB laptop GPU (in progress), LUNAX Fire Calendar (NASA Space Apps 2026), Conecta+ (IBM SkillsBuild challenge, team lead), an LLM benchmark across multiple GPUs, File Organizer, Breakout in C and an open-source contribution to PAM UFRGS.
+- **Projects:** Diplomacy (a web app for Model UN simulations, online pilot), a local coding assistant on an 8 GB laptop GPU (in progress), LUNAX Fire Calendar (NASA Space Apps 2026), Conecta+ (IBM SkillsBuild challenge, team lead), an LLM benchmark across multiple GPUs, File Organizer, PAM UFRGS (an independent continuation of an open-source enrollment app) and Breakout in C.
 - **Activities:** UFRGSMUN 2026, UN Office of Counter-Terrorism committee.
 - **Stack & contact**, plus a one-page résumé in each language.
 
